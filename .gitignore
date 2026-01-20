@@ -1,0 +1,32 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+.storage_state.json
+auth.json
+reports/
+logs/
+screenshots/
+.DS_Store
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+
+# virtualenv
+venv/
+.venv/
+
+# generated artifacts
+reports/
+logs/
+screenshots/
+recovered_src/
+
+
+
+
+

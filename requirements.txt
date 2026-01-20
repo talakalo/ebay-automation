@@ -1,0 +1,7 @@
+pytest==8.2.2
+pytest-xdist==3.6.1
+pytest-rerunfailures==12.0
+pytest-html==4.1.1
+allure-pytest==2.13.5
+playwright==1.49.0
+PyYAML==6.0.2
